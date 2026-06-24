@@ -1,0 +1,14 @@
+# MATLAB autosave files
+*.asv
+
+# MATLAB generated output files
+optimization_results.mat
+mode_fidelity_results.mat
+MY_OPTIMIZED_MASKS.mat
+
+# MATLAB temporary files
+*.m~
+
+# OS files
+.DS_Store
+Thumbs.db

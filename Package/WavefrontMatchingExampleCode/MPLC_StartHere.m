@@ -309,7 +309,7 @@ X = ((1:Nx)-(Nx./2+0.5)).*pixelSize;
 Y = ((1:Ny)-(Ny./2+0.5)).*pixelSize;
 [X Y] = meshgrid(X,Y);
 
-%Create the HG-modesuik
+%Create the HG modes
 disp('Generating output basis...');
 
 %Convert to polar-coordinates and rotate by 45degrees
@@ -659,7 +659,7 @@ couplingMatrix = zeros(modeCount,modeCount);
 
 %For every mode in
 for modeIdx=1:modeCount
-    %get the conjugate field in the forward direction at the l0ast plane
+    %get the conjugate field in the forward direction at the last plane
     fieldIn = conj(squeeze(FIELDS(1,planeCount,modeIdx,:,:)));
     %Apply the phase mask to the field
     fieldIn = fieldIn.*squeeze(exp(1i.*angle(MASKS(planeCount,:,:))));
